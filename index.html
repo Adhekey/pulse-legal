@@ -1,38 +1,161 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Información legal y de privacidad de Pulse." />
-  <title>Pulse | Información legal</title>
+  <meta name="description" content="Pulseart — Aplicación de escritorio para programar y publicar tus videos en TikTok, Facebook e Instagram usando las APIs oficiales." />
+  <title>Pulseart | Programador de Videos para Creadores</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+
+  <!-- ─── Navbar ─── -->
   <header class="site-header">
-    <a class="brand" href="index.html"><img src="pulse-logo.jpg" alt="" /> Pulse</a>
-    <nav aria-label="Información legal">
-      <a href="privacidad.html">Privacidad</a>
-      <a href="condiciones.html">Condiciones</a>
-      <a href="eliminar-datos.html">Eliminar datos</a>
-    </nav>
+    <div class="header-container">
+      <a class="brand" href="index.html">
+        <span class="brand-logo">P</span>
+        <span class="brand-name">Pulseart</span>
+      </a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#features">Características</a>
+        <a href="#how-it-works">Cómo funciona</a>
+        <a href="privacidad.html">Privacidad</a>
+        <a href="condiciones.html">Condiciones</a>
+      </nav>
+    </div>
   </header>
+
   <main>
-    <p class="eyebrow">Información legal</p>
-    <h1>Pulse</h1>
-    <p class="summary">Pulse es una herramienta personal para organizar y publicar contenido en páginas de Facebook, cuentas profesionales de Instagram y cuentas de TikTok mediante sus APIs oficiales.</p>
-    <section>
-      <h2>Documentos</h2>
-      <ul>
-        <li><a href="privacidad.html">Política de privacidad</a></li>
-        <li><a href="condiciones.html">Condiciones del servicio</a></li>
-        <li><a href="eliminar-datos.html">Instrucciones para eliminar datos</a></li>
-      </ul>
+
+    <!-- ─── Hero ─── -->
+    <section class="hero-section">
+      <div class="hero-glow"></div>
+      <div class="hero-container">
+        <div class="badge">
+          <span class="badge-dot"></span>
+          Aplicación de Escritorio para Windows
+        </div>
+        <h1>Programa y publica tus videos desde tu escritorio</h1>
+        <p class="hero-subtitle">
+          Pulseart es tu herramienta personal para organizar, programar y subir contenido
+          directamente a <strong>TikTok</strong>, <strong>Facebook</strong> e <strong>Instagram</strong>
+          de forma segura mediante las APIs oficiales.
+        </p>
+        <div class="cta-group">
+          <a href="#features" class="btn btn-primary">Explorar características</a>
+          <a href="#how-it-works" class="btn btn-secondary">¿Cómo funciona?</a>
+        </div>
+
+        <div class="platforms-row">
+          <div class="platform-chip">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.4 19.6C5.12 20 12 20 12 20s6.88 0 8.6-.46a2.78 2.78 0 001.94-2A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor"/></svg>
+            TikTok
+          </div>
+          <div class="platform-chip">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            Facebook
+          </div>
+          <div class="platform-chip">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            Instagram
+          </div>
+        </div>
+      </div>
     </section>
-    <section>
-      <h2>Funcionamiento local</h2>
-      <p>La interfaz, la base de datos, los archivos multimedia y los tokens cifrados de Pulse permanecen en la computadora donde se ejecuta la aplicación.</p>
+
+    <!-- ─── Features ─── -->
+    <section id="features" class="features-section">
+      <div class="section-header">
+        <p class="section-eyebrow">Características</p>
+        <h2>Todo lo que necesitas como creador</h2>
+        <p class="section-desc">Integración directa y oficial con las plataformas más importantes.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent-color)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+          </div>
+          <h3>Login Seguro</h3>
+          <p>Autenticación OAuth directa con TikTok. Tus credenciales nunca pasan por servidores externos; todo es local y cifrado.</p>
+          <span class="feature-tag">Login Kit · user.info.basic</span>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent-color)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+          </div>
+          <h3>Publicación y Borradores</h3>
+          <p>Sube videos directamente a tu perfil o envíalos como borrador para darles los últimos toques antes de publicar.</p>
+          <span class="feature-tag">Content Posting API · video.upload · video.publish</span>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent-color)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          </div>
+          <h3>Estadísticas en Tiempo Real</h3>
+          <p>Consulta visualizaciones, likes y comentarios de tus videos publicados directamente dentro de la interfaz de escritorio.</p>
+          <span class="feature-tag">Content Posting API · video.list</span>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent-color)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h3>100 % Local y Privado</h3>
+          <p>Pulseart se ejecuta completamente en tu computadora. Los tokens de acceso se almacenan cifrados. No compartimos datos con terceros.</p>
+          <span class="feature-tag">Cifrado local · Sin servidores</span>
+        </div>
+      </div>
     </section>
+
+    <!-- ─── How It Works ─── -->
+    <section id="how-it-works" class="how-section">
+      <div class="section-header">
+        <p class="section-eyebrow">Flujo de uso</p>
+        <h2>¿Cómo funciona Pulseart?</h2>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <h3>Conecta tu cuenta</h3>
+          <p>Inicia sesión con tu cuenta oficial de TikTok usando OAuth. Se muestra tu nombre y avatar para confirmar la conexión.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <h3>Organiza tus videos</h3>
+          <p>Selecciona los videos que quieres publicar, establece títulos, descripciones y programa la fecha de publicación.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <h3>Publica o envía a borrador</h3>
+          <p>Elige publicar directamente en tu perfil o enviar el video como borrador para editarlo desde la app de TikTok.</p>
+        </div>
+      </div>
+    </section>
+
   </main>
-  <footer>Pulse · Vigente desde el 4 de julio de 2026</footer>
+
+  <!-- ─── Footer ─── -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span class="brand-logo brand-logo--sm">P</span>
+        <span class="brand-name">Pulseart</span>
+      </div>
+      <div class="footer-links">
+        <a href="privacidad.html">Política de privacidad</a>
+        <a href="condiciones.html">Términos de servicio</a>
+        <a href="eliminar-datos.html">Eliminar cuenta / datos</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Pulseart. Todos los derechos reservados. Las marcas comerciales de TikTok, Facebook e Instagram pertenecen a sus respectivos propietarios.</p>
+    </div>
+  </footer>
+
 </body>
 </html>
